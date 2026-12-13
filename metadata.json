@@ -1,0 +1,6 @@
+{
+  "name": "Kerala Mini Militia",
+  "description": "High Graphics Kerala-Themed Mod of Mini Militia by NIBRAS. Download the latest APK with Kerala jungle maps, realistic textures, and full LAN + Bluetooth multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

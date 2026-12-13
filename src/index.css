@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #06110b;
+    color: #f2efe7;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+/* Subtle woven coir / rope tactical border feel matching the Kerala Mini Militia UI */
+.coir-frame {
+  border: 1px solid rgba(212, 175, 55, 0.32);
+  box-shadow:
+    inset 0 1px 0 rgba(245, 217, 126, 0.14),
+    inset 0 -1px 0 rgba(88, 56, 26, 0.45),
+    0 14px 32px -18px rgba(0, 0, 0, 0.75);
+}
+
+.coir-cta {
+  background: linear-gradient(180deg, #b07f45 0%, #865a2b 52%, #68431e 100%);
+  border: 1.5px solid #e6b422;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 236, 173, 0.35),
+    inset 0 -2px 0 rgba(46, 26, 9, 0.65),
+    0 12px 28px -8px rgba(230, 180, 34, 0.28);
+  transition:
+    transform 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.coir-cta:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 236, 173, 0.45),
+    inset 0 -2px 0 rgba(46, 26, 9, 0.65),
+    0 16px 32px -8px rgba(230, 180, 34, 0.38);
+}
+
+.coir-cta:active {
+  transform: translateY(1px) scale(0.99);
+}
+
+.coir-secondary-btn {
+  background: linear-gradient(180deg, #213726 0%, #142419 100%);
+  border: 1px solid rgba(196, 152, 83, 0.45);
+  box-shadow: inset 0 1px 0 rgba(255, 232, 178, 0.08);
+  transition:
+    transform 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.coir-secondary-btn:hover {
+  border-color: #e6b422;
+  transform: translateY(-1px);
+}
+
+.coir-secondary-btn:active {
+  transform: translateY(1px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .coir-cta,
+  .coir-secondary-btn {
+    transition: none;
+  }
+}
