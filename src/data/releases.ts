@@ -25,7 +25,7 @@ export interface GameFeature {
 }
 
 export const LATEST_RELEASE: ApkRelease = {
-  version: '0.2',
+  version: '0.1',
   label: 'Latest Release',
   releaseDate: 'December 2026',
   size: '80.3 MB',
